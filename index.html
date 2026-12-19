@@ -4,24 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f8f8ff">
-<meta name="description" content="Rachid Awidah — Junior Full Stack Developer focused on Angular and Laravel.">
+<meta name="description" content="Rachid Awidah — Full Stack Developer focused on Angular and Laravel.">
 <link rel="canonical" href="https://rachidawidah.github.io/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Rachid Awidah | Junior Full Stack Developer">
+<meta property="og:title" content="Rachid Awidah | Full Stack Developer">
 <meta property="og:description" content="Explore my full-stack projects, technical skills and CV.">
 <meta property="og:url" content="https://rachidawidah.github.io/">
 <meta property="og:image" content="https://rachidawidah.github.io/profile.jpg">
 <meta name="twitter:card" content="summary">
-<title>Rachid Awidah | Junior Full Stack Developer</title>
+<title>Rachid Awidah | Full Stack Developer</title>
 <link rel="stylesheet" href="assets/fonts/fonts.css">
-<link rel="stylesheet" href="style.css?v=ingco-8">
-<script defer src="script.js?v=ingco-8"></script>
+<link rel="stylesheet" href="style.css?v=checkout-1">
+<script defer src="script.js?v=checkout-1"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
 <div class="header-inner">
-<a href="#home" class="identity"><img class="avatar" src="profile.jpg" width="64" height="64" alt="Portrait of Rachid Awidah"><span class="identity-copy"><strong>Rachid Awidah</strong><span>Junior Full Stack Developer</span></span></a>
+<a href="#home" class="identity"><img class="avatar" src="profile.jpg" width="64" height="64" alt="Portrait of Rachid Awidah"><span class="identity-copy"><strong>Rachid Awidah</strong><span>Full Stack Developer</span></span></a>
 <nav id="main-navigation" aria-label="Main navigation"><a href="#projects">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 <div class="header-actions"><div class="social-links">
 <a href="https://github.com/RachidAwidah" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><img src="assets/icons/github.svg" width="24" height="24" alt="" aria-hidden="true"></a>
@@ -32,20 +32,23 @@
 <main id="main">
 <section class="hero" id="home" aria-labelledby="hero-title">
 <div class="hero-copy">
-<h1 id="hero-title"><span>Interfaces with purpose.</span><span>Systems that work.</span></h1>
-<p class="hero-intro">I build practical web applications with a focus on Angular and Laravel, bringing together thoughtful interfaces and reliable backend functionality.</p>
+<h1 id="hero-title"><span>From checkout</span><span>to inventory.</span></h1>
+<p class="hero-intro">I’m Rachid Awidah. I build web apps with Angular and Laravel. My point-of-sale system connects each sale to stock levels, purchasing and reports.</p>
 <div class="hero-actions"><a class="button primary" href="#projects"><span>View projects</span><img src="assets/icons/arrow-right.svg" width="24" height="24" alt="" aria-hidden="true"></a><a class="cv-link" href="Rachid-Awidah-CV.pdf" download>Download CV</a></div>
-<ul class="hero-stack" aria-label="Core technologies"><li>Angular</li><li>Laravel</li><li>TypeScript</li></ul>
+<a class="source" href="https://github.com/RachidAwidah/pos_system">View POS code on GitHub ↗</a>
 </div>
-<figure class="architecture">
-<div class="architecture-visual">
-<img src="assets/architecture.webp" width="680" height="520" alt="" aria-hidden="true" fetchpriority="high">
-<div class="architecture-label frontend-label"><strong>Frontend</strong><span>Angular · TypeScript</span></div>
-<div class="architecture-label backend-label"><strong>Backend</strong><span>Laravel · PHP</span></div>
-<div class="architecture-label database-label"><strong>Database</strong><span>MySQL</span></div>
-</div>
-<figcaption>Core parts of a web application</figcaption>
-</figure>
+
+<aside class="counter" aria-labelledby="sample">
+ <div class="till"><strong id="sample">POS demo</strong><span>Sample data</span></div>
+ <div class="slip">
+  <div class="product"><svg width="66" height="66" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 25h34v11a16 16 0 0 1-16 16h-2a16 16 0 0 1-16-16zM46 27h5a7 7 0 0 1 0 14h-6M7 55h46M23 18q-6-4 0-10m11 10q-6-4 0-10" stroke-linecap="round"/></svg><div><strong>Coffee mug</strong><small>$8.00</small></div>
+  <div class="step" dir="ltr"><button type="button" id="less" aria-label="Decrease quantity">−</button><b id="units">2</b><button type="button" id="more" aria-label="Increase quantity">+</button></div></div>
+  <div aria-live="polite" aria-atomic="true"><div class="bill"><span>Total</span><strong id="total" dir="ltr">$16.00</strong></div>
+  <div class="balance"><span>Stock after sale</span><b id="stock" dir="ltr">10 / 12</b></div></div>
+  <div class="meter" aria-hidden="true"></div>
+ </div>
+ <a href="#pos-system">Explore the POS project</a>
+</aside>
 </section>
 <section class="selected-work container" id="projects" aria-labelledby="work-title">
 <div class="section-heading"><h2 id="work-title">Selected work</h2><span aria-hidden="true"></span></div>
@@ -68,7 +71,7 @@
 </section>
 <section class="about-section container content-section" id="about">
 <div class="section-heading"><h2>About &amp; skills</h2><span aria-hidden="true"></span></div>
-<div class="about-layout"><div><p class="eyebrow">Computer Engineering · University of Aleppo · 2026</p><h3>Learning through building.</h3><p class="about">I'm a Junior Full Stack Developer and Computer Engineering graduate interested in creating practical, user-focused web applications. I work with Angular and Laravel and enjoy connecting frontend experiences with backend logic and data. I'm continuously developing my skills through hands-on projects and learning.</p></div>
+<div class="about-layout"><div><p class="eyebrow">Computer Engineering · University of Aleppo · 2026</p><h3>How I work</h3><p class="about">I start with the task someone needs to finish. For a cashier, that means scanning an item and seeing the total. For a school administrator, it means understanding which indicators shaped a school’s score.</p></div>
 <div class="skills" id="skills"><div><h4>Frontend</h4><p>Angular · TypeScript · HTML · CSS</p></div><div><h4>Backend</h4><p>Laravel · PHP · Python · FastAPI</p></div><div><h4>Data &amp; tools</h4><p>MySQL · Git · GitHub · Docker</p></div></div></div>
 </section>
 <section class="project-details container content-section" aria-label="Project details">
@@ -123,7 +126,7 @@
 </article>
 </section>
 <section class="contact-section container content-section" id="contact">
-<p class="eyebrow">Have an opportunity in mind?</p><h2>Let’s talk.</h2><p>I’m interested in Junior Full Stack Developer opportunities and projects where I can contribute and keep learning.</p>
+<p class="eyebrow">Have an opportunity in mind?</p><h2>Let’s talk.</h2><p>Have a web app in mind or a full-stack role to discuss? Email me about the project and your team.</p>
 <div class="contact-actions"><a class="button primary" href="mailto:Rachidawidah1@gmail.com"><span>Email Me</span><img src="assets/icons/arrow-up-right.svg" width="24" height="24" alt="" aria-hidden="true"></a><a class="email-text" href="mailto:Rachidawidah1@gmail.com">Rachidawidah1@gmail.com</a></div><div class="social-links">
 <a href="https://github.com/RachidAwidah" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><img src="assets/icons/github.svg" width="24" height="24" alt="" aria-hidden="true"></a>
 <a href="https://www.linkedin.com/in/%D8%B1%D8%B4%D9%8A%D8%AF-%D8%B9%D9%88%D9%8A%D8%B6%D8%A9-114357429/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src="assets/icons/linkedin.svg" width="24" height="24" alt="" aria-hidden="true"></a>

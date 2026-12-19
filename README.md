@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Rachid Awidah</h1>
-<p align="center"><strong>Junior Full Stack Developer</strong><br>Computer Engineering Graduate · University of Aleppo · 2026</p>
+<p align="center"><strong>Full Stack Developer</strong><br>Computer Engineering Graduate · University of Aleppo · 2026</p>
 
 <p align="center">
   <a href="https://rachidawidah.github.io">Portfolio</a> ·
@@ -14,7 +14,7 @@
 
 ## About me
 
-I build practical web applications with Angular and Laravel, connecting frontend interfaces with backend logic and data. I am developing my skills through personal projects and collaborative work, and I am interested in Junior Full Stack Developer opportunities.
+I build web applications with Angular and Laravel. Try the [checkout demo](https://rachidawidah.github.io/) or explore the [point-of-sale source code](https://github.com/RachidAwidah/pos_system).
 
 ## Technologies
 
