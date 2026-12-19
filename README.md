@@ -42,16 +42,20 @@ A project for an INGCO agent in Syria, developed during a one-month training pro
 
 ## About this portfolio
 
-A responsive website built with HTML, CSS and JavaScript, featuring the approved white and lavender design, contact links, a downloadable CV, and lightweight animations that respect reduced-motion preferences.
+A responsive website built with HTML, CSS and JavaScript, with a Three.js product preview animated by GSAP. The calculator works independently of WebGL. Reduced motion and data saver use a still render. The dashboard and dataset screenshots show the project frontends running with sample data. The pricing example illustrates the API logic.
 
 | File | Purpose |
 | --- | --- |
 | `index.html` | Semantic page content |
 | `style.css` | Responsive layout, RTL and reduced-motion styles |
 | `script.js` | Arabic/English language switch |
-| `assets/` | Local fonts, icons and project illustrations |
+| `assets/` | Local fonts, screenshots and the bundled checkout scene |
 | `profile.jpg` | Profile photo |
 | `Rachid-Awidah-CV.pdf` | Downloadable resume |
+
+## Checkout preview
+
+Edit `src/checkout.js`, then run `npm install` and `npm run build` to refresh `assets/checkout.js`. The built file is committed for GitHub Pages.
 
 ## Update from Android
 
