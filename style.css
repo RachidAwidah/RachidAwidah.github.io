@@ -13,8 +13,8 @@ p{color:var(--muted)}
 .skip-link{position:fixed;top:-150px;background:white;padding:10px;z-index:10}.skip-link:focus{top:8px}
 .container,.header-inner,.hero{width:min(1200px,90%);margin-inline:auto}
 .site-header{position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--line);z-index:5}
-.header-inner,.identity,nav,.header-actions,.social-links,.hero-actions,.button,.cv-link,.product,.step,.till,.receipt,.bill,.balance,.contact-actions,footer,figcaption,.example div{display:flex;align-items:center;gap:14px}
-.header-inner,footer,figcaption,.till,.product,.receipt,.example div{justify-content:space-between}
+.header-inner,.identity,nav,.header-actions,.social-links,.hero-actions,.button,.cv-link,.product,.step,.till,.receipt,.bill,.balance,.contact-actions,footer,figcaption{display:flex;align-items:center;gap:14px}
+.header-inner,footer,figcaption,.till,.product,.receipt{justify-content:space-between}
 .header-inner{min-height:80px;position:relative}
 .avatar{width:46px;height:46px;object-fit:cover;border-radius:50%;border:1px solid var(--line)}
 .identity{font-size:21px;letter-spacing:-.04em}
@@ -97,10 +97,10 @@ figcaption a,.project-link,.back-link{color:var(--accent);font-weight:700;text-d
 .tag{background:var(--wash);padding:4px 12px;border-radius:10px;font-size:14px;font-weight:bold}
 .project-detail h3{font-size:25px;margin-bottom:14px}
 .grid{gap:14px;margin-top:20px}
-.tile,.example{border-radius:16px;padding:22px;background:#f0f1f8}
+.tile{border-radius:16px;padding:22px;background:#f0f1f8}
 .tile h3,.tile h4{font-size:19px;margin:0 0 8px}
-.example{max-width:640px;margin-block:28px;background:var(--wash)}
-.example div{padding-top:10px;border-top:1px solid #ccc9e8;margin-top:10px}
+
+
 .back-link,.project-link{display:inline-block;margin-top:22px;margin-inline-end:22px}
 .contact-section{background:var(--wash);padding:clamp(20px,4vw,60px);border-radius:28px;margin-block:36px}
 .contact-actions{margin:22px 0;flex-wrap:wrap}
