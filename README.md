@@ -1,67 +1,64 @@
-<p align="center">
-  <img src="profile.jpg" width="120" alt="Rachid Awidah">
-</p>
+# Rachid Awidah
 
-<h1 align="center">Rachid Awidah</h1>
-<p align="center"><strong>Full Stack Developer</strong><br>Computer Engineering Graduate · University of Aleppo · 2026</p>
+Computer Engineer & Full-Stack Web Developer · [GitHub](https://github.com/RachidAwidah) · [Email](mailto:Rachidawidah1@gmail.com)
 
-<p align="center">
-  <a href="https://rachidawidah.github.io">Portfolio</a> ·
-  <a href="https://rachidawidah.github.io/Rachid-Awidah-CV.pdf">Download CV</a> ·
-  <a href="mailto:Rachidawidah1@gmail.com">Email Me</a> ·
-  <a href="https://www.linkedin.com/in/%D8%B1%D8%B4%D9%8A%D8%AF-%D8%B9%D9%88%D9%8A%D8%B6%D8%A9-114357429/">LinkedIn</a>
-</p>
+A bilingual English and Arabic portfolio with a Three.js assembly, a GPU-animated network, an interactive skills matrix and three project case studies. The site opens in English and remembers the reader’s language preference when local storage is available.
 
-## About me
+## Open the preview
 
-I build web applications with Angular and Laravel. Try the [checkout demo](https://rachidawidah.github.io/) or explore the [point-of-sale source code](https://github.com/RachidAwidah/pos_system).
+Open the standalone HTML in a browser. It contains the script, fonts, résumé, project gallery and fallback artwork. The project cards open local detail views in the same file. Use the step buttons to follow each workflow and open gallery images for a closer look. Only external links and email require another service.
 
-## Technologies
+When opening the source archive instead, keep index.html beside its assets and résumé.
 
-| Area | Technologies |
-| --- | --- |
-| Frontend | Angular, TypeScript, HTML, CSS, JavaScript |
-| Backend | Laravel, PHP, Python, FastAPI |
-| Data and tools | MySQL, Git, GitHub, Docker |
+## Rebuild or export
 
-## Selected projects
+Use a current Node.js LTS installation with npm. From the project root run the following commands.
 
-### POS & Business Management System
+```sh
+npm ci
+npm test
+npm run preview
+```
 
-A personal full-stack project built with Angular, Laravel, PHP and MySQL. It brings together sales, inventory, purchasing, customer and supplier records, role-based permissions, and business reports. Packaged with Docker for local deployment.
+The preview command rebuilds `assets/portfolio.js` and writes `preview/Rachid-Portfolio.html` as a self-contained file. Run `npm run build` to update only the bundle. Deployment is separate.
 
-[Explore the source code](https://github.com/RachidAwidah/pos_system)
-
-### Intelligent School Quality Analytics Platform
-
-A graduation project at the University of Aleppo. Built with Angular and Python/FastAPI, the platform uses PCA and K-means for school data analysis. The project report documents validation of its scoring system on 882 schools, with a composite score based on 20 indicators.
-
-### INGCO Syria — E-commerce Backend
-
-A project for an INGCO agent in Syria, developed during a one-month training programme at Spica Agency in Al-Aziziyah, Aleppo. As part of a three-person backend team, I contributed across e-commerce, accounting and other backend modules, as well as API documentation and Postman testing. Technologies: Laravel, PHP, REST APIs and Postman.
-
-## About this portfolio
-
-A responsive website built with HTML, CSS and JavaScript, with a Three.js product preview animated by GSAP. The calculator works independently of WebGL. Reduced motion and data saver use a still render. The dashboard and dataset screenshots show the project frontends running with sample data. The pricing example illustrates the API logic.
+## Where to make changes
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Semantic page content |
-| `style.css` | Responsive layout, RTL and reduced-motion styles |
-| `script.js` | Arabic/English language switch |
-| `assets/` | Local fonts, screenshots and the bundled checkout scene |
-| `profile.jpg` | Profile photo |
-| `Rachid-Awidah-CV.pdf` | Downloadable resume |
+| `index.html` | Headings, navigation, identity, CV and verified contact links |
+| `src/content.js` | Project details and technology groups in both languages |
+| `src/main.js` | Language, navigation and interaction setup |
+| `src/core.js` | Faceted plates, reflection environment, emissive interior and halo |
+| `src/network.js` | GLSL deformation, particles, lines and resource cleanup |
+| `src/layout.js` | Network density, topology and camera poses |
+| `src/scene.js` | Rendering, pointer input, frame budget and lifecycle |
+| `assets/*.css` | Responsive layout, RTL, reduced motion, project steps and gallery |
+| `tools/pack.mjs` | Embeds local resources and the four project images into the offline HTML |
+| `assets/licenses/` | Third-party notices and font licenses |
 
-## Checkout preview
+## Project details and image provenance
 
-Edit `src/checkout.js`, then run `npm install` and `npm run build` to refresh `assets/checkout.js`. The built file is committed for GitHub Pages.
+Append a fragment to the HTML filename to open a project directly. The steps, captions and details are available in English and Arabic.
 
-## Update from Android
+| Fragment | Project | Gallery |
+| --- | --- | --- |
+| #project/school | School analytics | Dataset manager screenshot with sample data |
+| #project/ingco | INGCO Syria | Original catalogue illustration with product cards, created for the portfolio. It does not show the client’s actual site. |
+| #project/pos | Inventory and point of sale | Login and dashboard screenshots with sample data. [View the inventory source](https://github.com/RachidAwidah/pos_system) |
 
-1. Open this repository in your mobile browser. Enable **Desktop site** if needed.
-2. Select **Add file → Upload files** on the Pages source branch.
-3. Upload the files you changed and select **Commit changes**.
-4. Check the deployment in **Actions**, then open the portfolio and test your changes.
+Only the inventory project includes a repository link. The case studies work offline without connecting to application servers.
 
-GitHub Pages serves this site from the root of the `main` branch. To preview locally, download the repository and open `index.html` with its accompanying files in the same folder.
+## Motion and browser verification
+
+The scene targets 60 frames per second with adaptive pixel density. Below 760 pixels it uses 118 nodes and 580 dust particles, down from 268 and 1,900. The pause control freezes idle motion and pointer effects. Scrolling still changes the composition. The browser's reduced-motion preference starts with animation paused. WebGL2 loss or unavailable render targets select a static render in `assets/poster.webp`.
+
+The optional browser checks use Playwright with installed Google Chrome. Run them after the preview build.
+
+```sh
+npm install --no-save playwright
+node tools/check-ux.cjs preview/Rachid-Portfolio.html
+node tools/check-render.cjs preview/Rachid-Portfolio.html
+```
+
+The rendering check counts WebGL network draws while moving the cursor and scrolling in a headless browser. This measures draw submissions. Device display performance varies with the GPU, refresh rate and power settings.

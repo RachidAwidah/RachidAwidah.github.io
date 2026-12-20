@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="830" viewBox="0 0 1440 830" font-family="Arial, sans-serif">
+  <title>INGCO Syria — illustrative hand tools catalog</title>
+  <defs>
+    <linearGradient id="steel" x2="1" y2=".18">
+      <stop stop-color="#52606d"/><stop offset=".18" stop-color="#a8b2bc"/><stop offset=".36" stop-color="#f8fcff"/><stop offset=".53" stop-color="#b3bec8"/><stop offset=".78" stop-color="#636f7e"/><stop offset=".96" stop-color="#d5dde0"/><stop offset="1" stop-color="#72808c"/>
+    </linearGradient>
+    <linearGradient id="gold" x2="1" y2=".05">
+      <stop stop-color="#e28204"/><stop offset=".29" stop-color="#ffbf35"/><stop offset=".57" stop-color="#ffaf12"/><stop offset="1" stop-color="#e48900"/>
+    </linearGradient>
+    <linearGradient id="grip" x2="1" y2=".25">
+      <stop stop-color="#111923"/><stop offset=".38" stop-color="#40484f"/><stop offset=".55" stop-color="#22282f"/><stop offset="1" stop-color="#101115"/>
+    </linearGradient>
+    <linearGradient id="surface" x2=".8" y2="1">
+      <stop stop-color="#f8fafc"/><stop offset="1" stop-color="#eaeff3"/>
+    </linearGradient>
+    <radialGradient id="shadow">
+      <stop stop-color="#172233" stop-opacity=".24"/><stop offset="1" stop-color="#182535" stop-opacity="0"/>
+    </radialGradient>
+    <g id="card">
+      <rect width="406" height="482" rx="18" fill="white" stroke="#d9dfe5" stroke-width="2"/>
+      <rect x="13" y="13" width="380" height="322" rx="12" fill="url(#surface)"/>
+      <ellipse cx="204" cy="298" rx="149" ry="19" fill="url(#shadow)"/>
+      <circle cx="353" cy="414" r="24" fill="#ffb31b"/>
+      <path d="M345 414h17m-7-7 7 7-7 7" fill="none" stroke="#1b2128" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    </g>
+    <g id="cut">
+      <path d="M0-131H10L21-84Q15-76 25-64L18-37L49 113Q50 129 36 129L21 123L7-12L-17-40L0-82Z" fill="url(#steel)" stroke="#626c77" stroke-width="2"/>
+      <path d="M4-126L11-85L3-78" fill="#424c55"/>
+      <path d="M13-25Q40-35 42-20L39-9Q63 69 60 130Q57 144 37 140L25 136Q31 75 13-9Z" fill="url(#grip)"/>
+      <path d="M12-28L42-35L48-21L36-15Q63 38 62 126Q54 140 44 131Q54 73 25-7L10-10Z" fill="url(#gold)"/>
+      <path d="M19-4Q42 55 38 116" stroke="#505459" fill="none" stroke-width="3" stroke-dasharray="3 5"/>
+    </g>
+  </defs>
+  <rect width="1440" height="830" fill="#f3f5f7"/>
+  <rect width="1440" height="104" fill="#151a20"/>
+  <g fill="#ffb51c" font-weight="900">
+    <text x="75" y="70" font-size="52" letter-spacing="-2.5">INGCO</text>
+    <rect x="348" y="99" width="93" height="5"/>
+  </g>
+  <g font-size="23" fill="white" font-weight="600">
+    <text x="348" y="61" fill="#ffb51c">Products</text>
+    <text x="505" y="61">About</text>
+    <text x="637" y="61">Support</text>
+    <text x="1299" y="61">EN</text>
+  </g>
+  <g stroke="white" fill="none" stroke-width="3">
+    <circle cx="1220" cy="49" r="12"/><path d="M1229 58l10 10M1343 49l7 7 7-7"/>
+  </g>
+  <rect x="78" y="179" width="9" height="58" rx="4" fill="#ffad0a"/>
+  <text x="107" y="229" font-size="63" font-weight="700" fill="#151a20" letter-spacing="-2">Hand tools</text>
+  <rect x="968" y="174" width="393" height="66" rx="33" fill="white" stroke="#d4dbe3" stroke-width="2"/>
+  <circle cx="1010" cy="204" r="11" fill="none" stroke="#646e7e" stroke-width="3"/>
+  <path d="M1018 212l10 10" stroke="#646e7e" stroke-width="3"/>
+  <text x="1045" y="215" font-size="22" fill="#697383">Search products</text>
+  <g transform="translate(78 283)">
+    <use href="#card"/>
+    <g transform="translate(205 171) rotate(34)">
+      <path d="M-20-87H20L18 17H-18Z" fill="url(#steel)"/>
+      <path d="M-24-78H24L25 115Q25 139 5 139H-5Q-25 139-25 115Z" fill="url(#gold)"/>
+      <path d="M-26-13H26L28 114Q29 133 15 133H-15Q-29 133-28 114Z" fill="url(#grip)"/>
+      <path d="M-23-6l12 16v86l-11 13M23-6L11 10v86l11 13" fill="url(#gold)"/>
+      <path d="M-21 118H21" stroke="#eda218" stroke-width="5"/>
+      <path d="M-111-77Q-70-129-9-132H26L45-124L69-126L74-133H99V-79H73L66-85L42-86L24-74H-20L-35-96Q-82-98-111-77Z" fill="url(#steel)" stroke="#58626b" stroke-width="2"/>
+      <path d="M-107-79Q-66-105-36-95L-21-76H21L44-88L70-86V-94L21-95L-11-89L-30-102Q-76-106-107-79Z" fill="#232d39" opacity=".58"/>
+      <rect x="77" y="-130" width="19" height="48" rx="3" fill="#737e87"/>
+    </g>
+    <text x="29" y="386" font-size="29" font-weight="bold" fill="#141b25">Claw hammer</text>
+    <text x="29" y="435" font-size="22" fill="#626f80">Fiberglass handle</text>
+  </g>
+  <g transform="translate(517 283)">
+    <use href="#card"/>
+    <g transform="translate(202 169) rotate(-13)">
+      <path d="M-158 52H-28V82H-160Z" fill="url(#gold)"/>
+      <path d="M-154 61H-69" stroke="#49320f" stroke-width="11" stroke-dasharray="2 7"/>
+      <path d="M-165 49h10v45h-10z" fill="#616c76"/>
+      <path d="M-85 91L-107 25Q-121-87-25-109Q74-137 113-62Q127-26 113 69L87 99Z" fill="url(#grip)"/>
+      <path d="M-82 85L-101 13Q-105-74-22-99Q60-113 94-55L94 57L63 92Z" fill="url(#gold)"/>
+      <path d="M-92-27Q-74-97-15-97L-16-113Q-84-104-104-38M46-93L89-65L111-29L102 52L71 88L58 88L83 43L81-45L33-81Z" fill="#343a41"/>
+      <circle r="75" cx="-6" cy="-2" fill="#1e252b"/>
+      <circle r="60" cx="-6" cy="-2" stroke="#565e62" stroke-width="3" fill="url(#grip)"/>
+      <text x="-6" y="14" font-size="44" font-weight="900" text-anchor="middle" fill="#ffb620">5m</text>
+      <path d="M-77 78H64L78 93H-77Z" fill="#151b1f"/>
+    </g>
+    <text x="29" y="386" font-size="29" font-weight="bold" fill="#141b25">Measuring tape</text>
+    <text x="29" y="435" font-size="22" fill="#626f80">5 m × 25 mm</text>
+  </g>
+  <g transform="translate(956 283)">
+    <use href="#card"/>
+    <g transform="translate(206 163) rotate(35)">
+      <use href="#cut"/><use href="#cut" transform="scale(-1 1)"/>
+      <circle cy="-52" r="20" fill="url(#steel)" stroke="#4a5359" stroke-width="2"/>
+      <circle cy="-52" r="9" fill="#88909a"/>
+    </g>
+    <text x="29" y="386" font-size="29" font-weight="bold" fill="#141b25">Combination pliers</text>
+    <text x="29" y="435" font-size="22" fill="#626f80">Insulated grip</text>
+  </g>
+</svg>

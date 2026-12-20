@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="ra-apex" viewBox="0 0 128 128" width="32" height="32"
+  role="img" aria-label="Rachid Awidah — RA Apex">
+  <title>RA — Apex</title>
+  <defs>
+    <linearGradient id="ra-apex-g0" gradientUnits="userSpaceOnUse" x1="13" y1="14" x2="92" y2="66">
+      <stop offset="0" stop-color="#C2FCFF"/>
+      <stop offset="0.3333" stop-color="#2ADFFF"/>
+      <stop offset="0.6667" stop-color="#448DFA"/>
+      <stop offset="1" stop-color="#422483"/>
+    </linearGradient>
+    <linearGradient id="ra-apex-g1" gradientUnits="userSpaceOnUse" x1="15" y1="28" x2="34" y2="85">
+      <stop offset="0" stop-color="#AAF9FF"/>
+      <stop offset="0.3333" stop-color="#4EC0F6"/>
+      <stop offset="0.6667" stop-color="#1653AC"/>
+      <stop offset="1" stop-color="#422591"/>
+    </linearGradient>
+    <linearGradient id="ra-apex-g2" gradientUnits="userSpaceOnUse" x1="14" y1="100" x2="48" y2="53">
+      <stop offset="0" stop-color="#63A2FF"/>
+      <stop offset="0.5" stop-color="#66EDFF"/>
+      <stop offset="1" stop-color="#C0FFFB"/>
+    </linearGradient>
+    <linearGradient id="ra-apex-g3" gradientUnits="userSpaceOnUse" x1="58" y1="53" x2="86" y2="104">
+      <stop offset="0" stop-color="#D8FEFF"/>
+      <stop offset="0.3333" stop-color="#65CFFF"/>
+      <stop offset="0.6667" stop-color="#818EFF"/>
+      <stop offset="1" stop-color="#B686FF"/>
+    </linearGradient>
+    <linearGradient id="ra-apex-g4" gradientUnits="userSpaceOnUse" x1="65" y1="78" x2="68" y2="100">
+      <stop offset="0" stop-color="#CAB4FF"/>
+      <stop offset="1" stop-color="#8656FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="26" fill="#080F1D"/>
+  <g class="ink" fill="#F3F6FF" transform="translate(4 11.5) scale(.9375)">
+    <path d="M13 100V12H75C118 12 118 61 85.5 68L72.5 52H75C94 52 94 30 75 30H32V76Z" fill="url(#ra-apex-g0)"/>
+    <path d="M13 12H32V76L13 100Z" fill="url(#ra-apex-g1)"/>
+    <path d="M13 100L45 53L57 69L36 100Z" fill="url(#ra-apex-g2)"/>
+    <path d="M50 52H74L110 100H86Z" fill="url(#ra-apex-g3)"/>
+    <path d="M48 98L62 78L77 98Z" fill="url(#ra-apex-g4)"/>
+  </g>
+</svg>

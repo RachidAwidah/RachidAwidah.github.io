@@ -1,0 +1,327 @@
+.visual.ingco {
+  background: linear-gradient(140deg, #383747, #3a342e 50%, #8c6441);
+}
+.card .visual.ingco > span {
+  inset-inline-end: auto;
+  left: auto;
+  right: 6px;
+  top: 6px;
+}
+.card .visual.ingco img {
+  inset: 7% 6% auto;
+}
+.links [data-details] {
+  min-height: 42px;
+  gap: 9px;
+}
+.links [data-details] svg,
+.back svg {
+  width: 19px;
+  transition: translate 0.2s;
+}
+[dir='rtl'] :is([data-details], .flow) > svg,
+.back svg {
+  transform: rotate(180deg);
+}
+[dir='rtl'] .back svg {
+  transform: none;
+}
+.links [data-details]:hover svg {
+  translate: 3px;
+}
+[dir='rtl'] .links [data-details]:hover svg {
+  translate: -3px;
+}
+.reading :is(#motion, #mesh, #poster) {
+  display: none;
+}
+.reading #aurora {
+  opacity: 0.55;
+}
+#study {
+  max-width: 1300px;
+  margin-inline: auto;
+  width: calc(100% - var(--gutter) * 2);
+  padding-block: calc(var(--bar) + clamp(15px, 3vw, 48px)) 75px;
+}
+#study .back,
+#study .source {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--cyan);
+  min-height: 44px;
+  font-size: 15px;
+  font-weight: 700;
+}
+#study .back:hover,
+#study .source:hover {
+  color: white;
+}
+#study .source {
+  margin-top: 16px;
+}
+.studyLead,
+.studyFacts {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(35px, 5.4vw, 108px);
+}
+.studyLead {
+  align-items: center;
+  padding-block: clamp(22px, 3vw, 44px) clamp(36px, 4.2vw, 70px);
+}
+#study .studyType {
+  font-weight: 700;
+  font-size: 14px;
+  color: #b5c2d9;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.studyType:before {
+  content: '';
+  width: 28px;
+  height: 2px;
+  background: var(--cyan);
+}
+#study h1 {
+  font-size: clamp(41px, 5vw, 81px);
+  line-height: 1.04;
+  letter-spacing: -0.06em;
+  margin: 16px 0 23px;
+  white-space: normal;
+  text-wrap: balance;
+  outline: none;
+}
+#study .lede {
+  font-size: clamp(17px, 1.4vw, 23px);
+  color: #c8d3e6;
+  line-height: 1.65;
+  max-width: 41ch;
+  margin-bottom: 24px;
+}
+#study figure {
+  margin: 0;
+  position: relative;
+}
+
+#study .visual {
+  width: 100%;
+  margin: 0;
+  display: block;
+  aspect-ratio: auto;
+  border: 1px solid #c8dfff30;
+  border-radius: 17px;
+  box-shadow:
+    0 25px 60px #01081759,
+    0 0 90px #38487948;
+  overflow: visible;
+  cursor: zoom-in;
+}
+#study .visual img {
+  position: static;
+  width: 100%;
+  height: auto;
+  transform: none;
+  border-radius: 16px;
+}
+#study .visual > span {
+  width: 39px;
+  height: 39px;
+  inset-block-start: calc(100% + 10px);
+  inset-inline-end: 0;
+  background: #0a1325db;
+}
+#study .visual:hover > span {
+  background: #0d1526;
+  color: var(--cyan);
+}
+#study figcaption {
+  padding-inline-end: 52px;
+  min-height: 36px;
+  pointer-events: none;
+  color: #b0bbd2;
+  font-size: 13px;
+  margin-top: 12px;
+  line-height: 1.7;
+  position: relative;
+}
+.slides {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  position: relative;
+}
+.slides button {
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #becce0;
+}
+.studyFacts,
+.architecture {
+  border-top: 1px solid var(--line);
+  padding-block: clamp(28px, 3.8vw, 60px);
+}
+#study h2 {
+  font-size: clamp(26px, 2.4vw, 41px);
+  margin: 0 0 18px;
+  letter-spacing: -0.04em;
+}
+#study :is(.studyFacts, .architecture) :is(p, li) {
+  color: #c1cde3;
+  line-height: 1.8;
+  font-size: clamp(16px, 1.16vw, 20px);
+}
+.studyFacts ul {
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+.studyFacts li {
+  position: relative;
+  padding-inline-start: 24px;
+}
+.studyFacts li:before {
+  content: '';
+  position: absolute;
+  inset-inline-start: 1px;
+  top: 0.72em;
+  width: 6px;
+  height: 6px;
+  border-radius: 2px;
+  rotate: 45deg;
+  background: #6be0f7;
+}
+.flow {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+.flow > svg {
+  color: #758eaf;
+}
+.flow button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  flex: 1;
+  background: #10192bd1;
+  border: 1px solid #9db8d838;
+  border-radius: 15px;
+  min-height: 84px;
+  padding: 12px;
+  color: #d5dff2;
+  font-size: clamp(16px, 1.42vw, 24px);
+  font-weight: 700;
+  text-align: center;
+}
+.flow button:hover,
+.slides button:hover {
+  border-color: #72e6fb99;
+}
+#study button[aria-pressed='true'] {
+  border-color: #63e7fc80;
+  color: var(--cyan);
+  background: #11446360;
+}
+#stepNote {
+  margin-top: 24px;
+  max-width: 80ch;
+  min-height: 4em;
+}
+[dir='rtl'] #study :is(h1, h2) {
+  letter-spacing: 0;
+  line-height: 1.4;
+}
+[dir='rtl'] #study :is(p, li) {
+  line-height: 1.95;
+}
+@media (max-width: 1000px) {
+  .studyLead,
+  .studyFacts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+  }
+  .flow {
+    gap: 10px;
+  }
+  .flow button {
+    font-size: 15px;
+    gap: 8px;
+  }
+}
+@media (max-width: 759px) {
+  #study {
+    max-width: 545px;
+    padding-bottom: 38px;
+  }
+  .studyLead,
+  .studyFacts {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+  #study h1 {
+    font-size: clamp(36px, 10.3vw, 57px);
+    margin: 10px 0 16px;
+  }
+  #study .lede {
+    font-size: 17px;
+    margin-bottom: 17px;
+  }
+  #study .source {
+    margin-top: 10px;
+  }
+  #study h2 {
+    font-size: 25px;
+    margin-bottom: 12px;
+  }
+  #study figcaption {
+    font-size: 12px;
+  }
+  #study .visual > span {
+    width: 32px;
+    height: 32px;
+    inset-block-start: calc(100% + 9px);
+    inset-inline-end: 0;
+  }
+  .flow {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .flow button {
+    width: 100%;
+    min-height: 54px;
+  }
+  .flow > svg,
+  [dir='rtl'] .flow > svg {
+    transform: rotate(90deg);
+    height: 16px;
+  }
+  .architecture {
+    padding-bottom: 24px;
+  }
+  #stepNote {
+    min-height: 0;
+  }
+  .studyLead {
+    padding-top: 18px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .reading .studyLead {
+    animation: appear 0.38s ease-out both;
+  }
+  @keyframes appear {
+    from {
+      opacity: 0.25;
+      transform: translateY(12px);
+    }
+  }
+}
