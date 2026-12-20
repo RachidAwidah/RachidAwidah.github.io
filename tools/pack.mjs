@@ -63,6 +63,7 @@ const licenses = [
   .join('\n\n')
 const scripts = ['<script type="text/plain" id="licenses">\n' + licenses + '\n</script>']
 let html = readFileSync(locate('index.html'), 'utf8')
+  .replace('id="lang" href="ar.html"', 'id="lang" href="#home"')
   .replace(/<script\b[^>]*\bsrc=["']([^"']+)["'][^>]*>\s*<\/script>/gi, (tag, src) => {
     if (!local(src)) throw new Error('Unexpected remote script: ' + src)
     const js = readFileSync(locate(src), 'utf8')

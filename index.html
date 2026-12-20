@@ -4,15 +4,40 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rachid Awidah — Computer Engineer &amp; Full-Stack Web Developer</title>
-  <meta name="description" content="Rachid Awidah, computer engineer and full-stack web developer. Explore my approach to application architecture, web interfaces and data systems.">
+  <meta name="description" content="Rachid Awidah, computer engineer and full-stack web developer. Explore my work on school analytics, the INGCO Syria API and an inventory and point-of-sale system.">
   <meta name="theme-color" content="#050811">
   <link rel="canonical" href="https://rachidawidah.github.io/">
+  <link rel="alternate" hreflang="en" href="https://rachidawidah.github.io/">
+  <link rel="alternate" hreflang="ar" href="https://rachidawidah.github.io/ar.html">
+  <link rel="alternate" hreflang="x-default" href="https://rachidawidah.github.io/">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://rachidawidah.github.io/",
+  "inLanguage": "en",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://rachidawidah.github.io/#rachid-awidah",
+    "name": "Rachid Awidah",
+    "alternateName": "رشيد عويضة",
+    "jobTitle": "Computer Engineer & Full-Stack Web Developer",
+    "url": "https://rachidawidah.github.io/",
+    "image": "https://rachidawidah.github.io/profile.jpg",
+    "sameAs": [
+      "https://github.com/RachidAwidah",
+      "https://www.linkedin.com/in/%D8%B1%D8%B4%D9%8A%D8%AF-%D8%B9%D9%88%D9%8A%D8%B6%D8%A9-114357429/",
+      "https://syrian-technocrats.org/ar/freelancers/cmrqz0ngi003h01mu4yyvmlo3"
+    ]
+  }
+}
+  </script>
   <link rel="icon" type="image/png" sizes="32x32" href="assets/ra-32.png">
   <link rel="icon" type="image/svg+xml" sizes="any" href="assets/ra.svg">
   <link rel="stylesheet" href="assets/fonts/fonts.css">
   <link rel="stylesheet" href="assets/mesh.css">
   <link rel="stylesheet" href="assets/studies.css">
-  <script defer src="assets/portfolio.js"></script>
+  <script defer src="assets/portfolio.js?v=2"></script>
 </head>
 <body>
   <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -87,7 +112,7 @@
         <a href="#contact" data-ar="التواصل">Contact</a>
       </nav>
       <div class="tools">
-        <button id="lang"><svg><use href="#web"/></svg><span data-ar="English">العربية</span></button>
+        <a id="lang" href="ar.html" lang="ar" hreflang="ar"><svg><use href="#web"/></svg><span data-ar="English">العربية</span></a>
         <a href="Rachid-Awidah-CV.pdf" class="cv" download="Rachid-Awidah-CV.pdf"><span data-ar="السيرة الذاتية">Résumé</span><svg><use href="#download"/></svg></a>
         <button id="menu" aria-label="Navigation" aria-expanded="false" aria-controls="nav"><svg><path d="M2 8h20M2 16h20"/></svg></button>
       </div>
@@ -109,12 +134,21 @@
     <section id="stack" class="wrap" aria-labelledby="tech">
       <div class="matrix">
         <h2 id="tech" data-ar="تقنياتي">Tech stack</h2>
-        <div id="skills"></div>
+        <div id="skills">
+          <div class="skill"><h3>Frontend</h3><p>I turn complex datasets into searchable tables, charts and forms that work in either reading direction.</p><p dir="ltr">Angular · TypeScript · JavaScript · HTML · CSS</p></div>
+          <div class="skill"><h3>Backend</h3><p>I model business rules in Laravel and expose Python analysis through FastAPI.</p><p dir="ltr">Laravel · PHP · Python · FastAPI · REST</p></div>
+          <div class="skill"><h3>Databases</h3><p>I design relational tables around the questions a report must answer, from a single movement to a full inventory history.</p><p dir="ltr">MySQL · SQL · Eloquent ORM</p></div>
+          <div class="skill"><h3>Architecture &amp; DevOps</h3><p>I document API contracts, test requests and package services for repeatable local setups.</p><p dir="ltr">Docker · Git · GitHub · OpenAPI · Postman</p></div>
+        </div>
       </div>
     </section>
     <section id="projects" class="wrap" aria-labelledby="work">
       <h2 id="work" data-ar="مشاريع مختارة">Featured projects</h2>
-      <div class="cards"></div>
+      <div class="cards">
+        <article class="card"><div class="summary"><h3>School analytics</h3><p>A school quality dashboard that compares 882 schools across 20 indicators.</p></div></article>
+        <article class="card"><div class="summary"><h3>INGCO Syria API</h3><p>A multilingual product catalog and accounting services for an INGCO distributor in Syria.</p></div></article>
+        <article class="card"><div class="summary"><h3>Inventory &amp; POS</h3><p>An inventory system that traces each stock movement back to its transaction.</p></div></article>
+      </div>
     </section>
     <section id="contact" class="wrap" aria-labelledby="mind">
       <div class="mindset">

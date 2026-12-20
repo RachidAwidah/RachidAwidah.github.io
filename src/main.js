@@ -10,19 +10,23 @@ const nav = $('#nav'),
   dialog = $('dialog')
 const study = $('#study')
 const sections = [...document.querySelectorAll('main>section')]
-const copy = [...document.querySelectorAll('[data-ar]')].map((node) => [node, node.textContent])
+const offline = location.protocol === 'file:'
+const languageLink = $('#lang')
+const copy = [...document.querySelectorAll('[data-ar], [data-en]')].map((node) => [
+  node, node.dataset.en ?? node.textContent, node.dataset.ar ?? node.textContent,
+])
 const icon = (id) => `<svg aria-hidden="true"><use href="#${id}"/></svg>`
 const chips = (list) => `<ul class="chips">${list.map((s) => `<li dir="ltr">${s}</li>`).join('')}</ul>`
 const signal = (name) => document.dispatchEvent(new Event('mesh-' + name))
 const fine = matchMedia('(hover:hover) and (pointer:fine)')
 const reduce = matchMedia('(prefers-reduced-motion:reduce)')
-let ar = false,
+let ar = root.lang === 'ar',
   work = [],
   expanded = 0,
   dispose
 const t = (en, arabic) => (ar ? arabic : en)
 try {
-  ar = localStorage.getItem('awidah-mesh-language') === 'ar'
+  if (offline && localStorage.getItem('awidah-mesh-language') === 'ar') ar = true
 } catch {}
 
 function setMenu(open) {
@@ -348,7 +352,10 @@ function localize() {
   root.lang = ar ? 'ar' : 'en'
   root.dir = ar ? 'rtl' : 'ltr'
   document.title = pageTitle()
-  for (const [node, en] of copy) node.textContent = ar ? node.dataset.ar : en
+  for (const [node, en, arabic] of copy) node.textContent = t(en, arabic)
+  languageLink.lang = ar ? 'en' : 'ar'
+  $('.signature').setAttribute('aria-label', t('Rachid Awidah', 'رشيد عويضة'))
+  $('.mindset img').alt = t('Rachid Awidah', 'رشيد عويضة')
   nav.setAttribute('aria-label', t('Navigation', 'التنقل'))
   $('.cv').setAttribute('aria-label', t('Download résumé', 'تحميل السيرة الذاتية'))
   menu.setAttribute('aria-label', t('Navigation', 'قائمة التنقل'))
@@ -360,7 +367,13 @@ function localize() {
   signal('layout')
   queueScroll()
 }
-$('#lang').onclick = () => {
+languageLink.onclick = (event) => {
+  // Keep the project or section when following the regular, crawlable language link.
+  if (!offline) {
+    languageLink.hash = currentId ? location.hash : (root.dataset.section === 'home' ? '' : root.dataset.section)
+    return
+  }
+  event.preventDefault()
   ar = !ar
   localize()
   try {

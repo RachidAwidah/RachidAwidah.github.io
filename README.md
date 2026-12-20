@@ -2,7 +2,7 @@
 
 Computer Engineer & Full-Stack Web Developer · [GitHub](https://github.com/RachidAwidah) · [Email](mailto:Rachidawidah1@gmail.com)
 
-A bilingual English and Arabic portfolio with a Three.js assembly, a GPU-animated network, an interactive skills matrix and three project case studies. The site opens in English and remembers the reader’s language preference when local storage is available.
+A bilingual English and Arabic portfolio with a Three.js assembly, a GPU-animated network, an interactive skills matrix and three project case studies. The published site uses [English](https://rachidawidah.github.io/) and [Arabic](https://rachidawidah.github.io/ar.html) URLs. The standalone preview remembers the reader’s language preference when local storage is available.
 
 ## Open the preview
 
@@ -20,13 +20,15 @@ npm test
 npm run preview
 ```
 
-The preview command rebuilds `assets/portfolio.js` and writes `preview/Rachid-Portfolio.html` as a self-contained file. Run `npm run build` to update only the bundle. Deployment is separate.
+The preview command rebuilds both pages and `assets/portfolio.js`, then writes `preview/Rachid-Portfolio.html` as a self-contained file. Run `npm run build` before committing a change to the website. Keep the Google verification HTML file at the root of the published site.
 
 ## Where to make changes
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Headings, navigation, identity, CV and verified contact links |
+| `src/portfolio.html.in` | Shared source for `index.html` and `ar.html`, including headings, navigation, identity, CV and contact links |
+| `tools/pages.mjs` | Localized search metadata, profile, skills and project summaries |
+| `sitemap.xml`, `robots.txt` | Both public page URLs and the sitemap location |
 | `src/content.js` | Project details and technology groups in both languages |
 | `src/main.js` | Language, navigation and interaction setup |
 | `src/core.js` | Faceted plates, reflection environment, emissive interior and halo |
